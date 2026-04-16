@@ -1,4 +1,4 @@
-#  Misson 1: Tu CIrculo Cercano
+#  Misson 1: Tu Circulo Cercano
 
 #(no me juzgue profe son mis amistades del roblox-)
 
